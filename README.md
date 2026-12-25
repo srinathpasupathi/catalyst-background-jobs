@@ -4,7 +4,7 @@ A start-now, ask-later API for work that takes longer than a web request, on [Ca
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
 
-By default, an Advanced I/O function [stops after 30 seconds](https://docs.catalyst.zoho.com/en/serverless/help/functions/advanced-io/) by default, a job function [after 15 minutes](https://docs.catalyst.zoho.com/en/serverless/help/functions/job-functions/) by default. This example:
+By default, an Advanced I/O function [stops after 30 seconds](https://docs.catalyst.zoho.com/en/serverless/help/functions/advanced-io/), a job function [after 15 minutes](https://docs.catalyst.zoho.com/en/serverless/help/functions/job-functions/). This example:
 
 - Starts one task for one idempotency key, however often the request is repeated.
 - Saves the result of each step. If a job dies halfway, the next one goes on from the last finished step.
@@ -82,7 +82,7 @@ You need a Catalyst project, Node 24 and the Catalyst CLI (`npm install -g zcata
 
 2. In the console, open Job Scheduling and create a [job pool](https://docs.catalyst.zoho.com/en/job-scheduling/help/implementation/create-jobpool/) of type Function with the name `background_tasks`. Its memory [must be higher](https://docs.catalyst.zoho.com/en/job-scheduling/help/jobpool/key-concepts/) than the memory of `task_worker`, and it decides how many jobs run at the same time. The others wait.
 
-3. Link the folder to your project. Keep the existing `catalyst.json` if it asks.
+3. Link the folder to your project. Check afterwards that the content of `catalyst.json` is unchanged. The project ID is in the [General settings](https://docs.catalyst.zoho.com/en/getting-started/set-up-a-catalyst-project/general-settings/) of your project, and the org ID is part of the [console URL](https://docs.catalyst.zoho.com/en/getting-started/catalyst-organizations/).
 
    ```sh
    catalyst init --org YOUR_ORG_ID -p YOUR_PROJECT_ID -ni

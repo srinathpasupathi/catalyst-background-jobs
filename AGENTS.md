@@ -25,7 +25,7 @@ Background tasks with progress on Catalyst by Zoho. Two Node functions, two Data
 - A conditional UPDATE is not a lock; use an insert into a unique column.
 - The SDK can send a write again after a connection error, so `DUPLICATE_VALUE` can be about your own row. Read the row and compare `token`.
 - ZCQL `=` ignores upper and lower case, a unique column does not. IDs here are lower case hex, and the idempotency key is hashed.
-- By default, a SELECT returns at most 300 rows by default. `LIMIT` counts from 1.
+- By default, a SELECT returns at most 300 rows. `LIMIT` counts from 1.
 - `ROWID` is not the order in time: a newer row can have a lower one. To read many rows, go on after the last `ROWID` and not with an offset. For the order in time use `marked_at`.
 - `INVALID_ID` can also mean that the table is missing. Do not turn it into a 404.
 - Rows from ZCQL come back as `{ TableName: {...} }`. Numbers are strings.

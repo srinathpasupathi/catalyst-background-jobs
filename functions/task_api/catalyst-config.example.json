@@ -1,0 +1,12 @@
+{
+  "deployment": {
+    "name": "task_api",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "CALLER_KEYS": "demo:replace-with-the-hash-from-npm-run-new-key",
+      "JOB_POOL": "background_tasks"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

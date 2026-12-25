@@ -1,0 +1,12 @@
+{
+  "name": "catalyst-background-jobs",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "setup": "npm ci --prefix functions/task_api && npm ci --prefix functions/task_worker",
+    "sync": "node scripts/sync.js",
+    "new-key": "node scripts/new-key.js",
+    "test": "node --test test/*.test.js"
+  }
+}

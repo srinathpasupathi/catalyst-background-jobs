@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "source": "functions",
+    "targets": ["task_api", "task_worker"],
+    "ignore": []
+  }
+}

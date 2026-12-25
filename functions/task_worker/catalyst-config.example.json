@@ -1,0 +1,11 @@
+{
+  "deployment": {
+    "name": "task_worker",
+    "stack": "node24",
+    "type": "job",
+    "env_variables": {
+      "JOB_POOL": "background_tasks"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

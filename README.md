@@ -4,6 +4,8 @@ A start-now, ask-later API for work that takes longer than a web request, on [Ca
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
 
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
+
 By default, an Advanced I/O function [stops after 30 seconds](https://docs.catalyst.zoho.com/en/serverless/help/functions/advanced-io/), a job function [after 15 minutes](https://docs.catalyst.zoho.com/en/serverless/help/functions/job-functions/). This example:
 
 - Starts one task for one idempotency key, however often the request is repeated.
